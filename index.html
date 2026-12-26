@@ -33,7 +33,7 @@
     </div>
   </section>
 
-  <!-- NAVBAR (tersembunyi saat hero masih terlihat) -->
+ <!-- NAVBAR (tersembunyi saat hero masih terlihat) -->
   <nav id="mainNavbar" class="navbar navbar-expand-md bg-body-tertiary sticky-top mynavbar is-hidden">
     <div class="container">
       <a class="navbar-brand" href="#hero">Denali &amp; Rayyan</a>
@@ -42,22 +42,34 @@
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
-        <div class="offcanvas-header">
-          <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Denali &amp; Rayyan</h5>
-          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-        </div>
-        <div class="offcanvas-body">
-          <div class="navbar-nav ms-auto">
-            <a class="nav-link" href="#home">Home</a>
-            <a class="nav-link" href="#info">Info</a>
-            <a class="nav-link" href="#rsvp">RSVP</a>
-            <a class="nav-link" href="#gifts">Gifts</a>
-          </div>
+      <!-- Menu desktop saja -->
+      <div class="collapse navbar-collapse">
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#info">Info</a>
+          <a class="nav-link" href="#rsvp">RSVP</a>
+          <a class="nav-link" href="#gifts">Gifts</a>
         </div>
       </div>
     </div>
   </nav>
+
+  <!-- OFFCANVAS (di luar <nav> agar tidak ikut transform/opacity navbar) -->
+  <div class="offcanvas offcanvas-end my-offcanvas" tabindex="-1" id="offcanvasNavbar"
+    aria-labelledby="offcanvasNavbarLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Denali &amp; Rayyan</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="navbar-nav">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#info">Info</a>
+        <a class="nav-link" href="#rsvp">RSVP</a>
+        <a class="nav-link" href="#gifts">Gifts</a>
+      </div>
+    </div>
+  </div>
 
   <!-- HOME -->
   <section id="home" class="home">
